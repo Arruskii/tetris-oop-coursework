@@ -1,0 +1,20 @@
+# Compiled & Build
+out/
+*.class
+*.jar
+!lib/*.jar
+
+# Coursework docs & diagrams (keep only code, tests, libs in repo)
+Отчёт и презентация/
+Диаграмма классов/
+UML/
+Макет Интерфейса/
+*.docx
+*.pptx
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
